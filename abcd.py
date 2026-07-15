@@ -99,7 +99,11 @@ with st.sidebar:
 This chatbot can help you with:
 
 - 📚 Courses
+<<<<<<< HEAD
 - 📝 Admission
+=======
+- 📝 Admissions
+>>>>>>> 6d3f985bb8f656b39697aafc3b684f0f2b4e259a
 - 💰 Fees
 - 🎯 Placements
 - 🏫 Campus Facilities
@@ -113,4 +117,8 @@ This chatbot can help you with:
 
     st.divider()
 
+<<<<<<< HEAD
     st.caption(f"Messages: {len(st.session_state.messages)}")
+=======
+    st.caption(f"Messages: {len(st.session_state.messages)}")
+>>>>>>> 6d3f985bb8f656b39697aafc3b684f0f2b4e259a
